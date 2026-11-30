@@ -1,0 +1,340 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   Agenflow design tokens (mirrors the original Webflow variables)
+   Breakpoints follow Webflow: desktop-first at 991 / 767 / 479px and
+   a large-desktop step at 1440px.
+------------------------------------------------------------------- */
+
+@custom-variant inview (&[data-inview]);
+@custom-variant open (&[data-open]);
+
+@theme {
+  --breakpoint-mob: 480px; /* max-mob:  <= 479px */
+  --breakpoint-mobl: 768px; /* max-mobl: <= 767px */
+  --breakpoint-tab: 992px; /* max-tab:  <= 991px */
+  --breakpoint-xl2: 1440px; /* xl2:      >= 1440px */
+
+  --color-c1: #82a0ff;
+  --color-c2: #f26c17;
+  --color-c3: #c0ecbf;
+  --color-c4: #a0325a;
+  --color-c5: #f0befa;
+  --color-c6: #2d7864;
+  --color-c7: #f09fa8;
+  --color-c8: #526123;
+  --color-c9: #c7caff;
+  --color-n1: #ffffff;
+  --color-n2: #fefae7;
+  --color-n3: #4b4548;
+  --color-n4: #3b001b;
+  --color-forest: #09352d;
+
+  --leading-s: 100%;
+  --leading-m: 150%;
+  --leading-l: 160%;
+  --leading-xl: 170%;
+  --leading-2xl: 200%;
+  --leading-3xl: 210%;
+
+  --tracking-m: 1px;
+  --tracking-l: 5%;
+
+  --ease-out-quad: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --ease-out-cubic: cubic-bezier(0.215, 0.61, 0.355, 1);
+
+  --animate-marquee: marquee var(--marquee-duration, 20s) linear infinite;
+  --animate-spin-8: spin-prop 8s linear infinite;
+  --animate-spin-10: spin-prop 10s linear infinite;
+  --animate-spin-10r: spin-prop 10s linear infinite reverse;
+  --animate-pulse-scale: pulse-scale 1.8s ease-in-out infinite alternate;
+  --animate-pulse-wobble: pulse-wobble 1.8s ease-in-out infinite alternate;
+  --animate-wiggle: wiggle 0.9s ease-in-out infinite alternate;
+  --animate-pop: pop 0.9s var(--ease-out-cubic) both;
+  --animate-hero-rise: hero-rise 1.3s var(--ease-out-cubic) both;
+  --animate-hero-sub: hero-sub 1.1s var(--ease-out-cubic) both;
+
+  @keyframes marquee {
+    from {
+      translate: 0 0;
+    }
+    to {
+      translate: calc(-100% - var(--marquee-gap, 0px)) 0;
+    }
+  }
+  @keyframes spin-prop {
+    to {
+      rotate: 360deg;
+    }
+  }
+  @keyframes pulse-scale {
+    from {
+      scale: 0.75;
+    }
+    to {
+      scale: 1;
+    }
+  }
+  @keyframes pulse-wobble {
+    from {
+      scale: 0.75;
+      rotate: 6deg;
+    }
+    to {
+      scale: 1;
+      rotate: -9deg;
+    }
+  }
+  @keyframes wiggle {
+    from {
+      rotate: -3deg;
+      translate: -3px -3px;
+    }
+    to {
+      rotate: 3deg;
+      translate: 3px 3px;
+    }
+  }
+  @keyframes pop {
+    from {
+      scale: 0;
+    }
+    to {
+      scale: 1;
+    }
+  }
+  @keyframes hero-rise {
+    from {
+      scale: 0.9;
+      translate: 0 100px;
+    }
+    to {
+      scale: 1;
+      translate: 0 0;
+    }
+  }
+  @keyframes hero-sub {
+    from {
+      opacity: 0;
+      scale: 1 1.1;
+      translate: 0 100px;
+    }
+    to {
+      opacity: 1;
+      scale: 1;
+      translate: 0 0;
+    }
+  }
+}
+
+/* Responsive tokens: font sizes + spacing scale */
+:root {
+  --fs-h1: 80px;
+  --fs-h2: 60px;
+  --fs-h3: 40px;
+  --fs-h4: 22px;
+  --fs-b1: 14px;
+  --fs-b2: 16px;
+  --fs-b3: 18px;
+  --fs-b4: 20px;
+
+  --p1: 20px;
+  --p2: 30px;
+  --p3: 40px;
+  --p4: 50px;
+  --p5: 60px;
+  --p6: 80px;
+  --p7: 100px;
+  --p8: 120px;
+  --p9: 140px;
+  --p10: 130px;
+  --p11: 160px;
+  --p12: 0px;
+
+  --g1: 8px;
+  --g2: 14px;
+  --g3: 16px;
+  --g4: 20px;
+  --g5: 24px;
+  --g6: 30px;
+  --g7: 32px;
+  --g8: 36px;
+  --g9: 40px;
+  --g10: 48px;
+  --g11: 80px;
+  --g12: 60px;
+  --g13: 100px;
+}
+
+@media (min-width: 1440px) {
+  :root {
+    --fs-h1: 100px;
+    --fs-h2: 72px;
+  }
+}
+
+@media (max-width: 991px) {
+  :root {
+    --fs-h1: 60px;
+    --fs-h2: 52px;
+    --fs-h3: 32px;
+    --p5: 40px;
+    --p4: 40px;
+    --p6: 60px;
+    --p7: 80px;
+    --p8: 80px;
+    --p9: 100px;
+    --p10: 80px;
+    --p11: 140px;
+    --g7: 24px;
+    --g8: 32px;
+    --g9: 32px;
+    --g11: 60px;
+    --g12: 50px;
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --fs-h1: 52px;
+    --fs-h2: 34px;
+    --fs-h3: 26px;
+    --fs-h4: 20px;
+    --p2: 20px;
+    --p4: 30px;
+    --p5: 30px;
+    --p6: 40px;
+    --p7: 60px;
+    --p8: 60px;
+    --p9: 80px;
+    --p10: 60px;
+    --p11: 60px;
+    --g7: 20px;
+    --g8: 30px;
+    --g11: 40px;
+    --g12: 40px;
+  }
+}
+
+@media (max-width: 479px) {
+  :root {
+    --fs-h1: 34px;
+    --fs-h2: 32px;
+    --fs-h3: 20px;
+    --fs-h4: 18px;
+    --fs-b1: 12px;
+    --p3: 30px;
+    --p4: 20px;
+    --p5: 20px;
+    --g5: 20px;
+    --g8: 24px;
+    --g9: 30px;
+    --g13: 80px;
+  }
+}
+
+@theme inline {
+  --font-heading: var(--font-boldonse), sans-serif;
+  --font-body: var(--font-dm-sans), sans-serif;
+  --font-label: var(--font-playfair), sans-serif;
+
+  --text-h1: var(--fs-h1);
+  --text-h2: var(--fs-h2);
+  --text-h3: var(--fs-h3);
+  --text-h4: var(--fs-h4);
+  --text-b1: var(--fs-b1);
+  --text-b2: var(--fs-b2);
+  --text-b3: var(--fs-b3);
+  --text-b4: var(--fs-b4);
+
+  --spacing-p1: var(--p1);
+  --spacing-p2: var(--p2);
+  --spacing-p3: var(--p3);
+  --spacing-p4: var(--p4);
+  --spacing-p5: var(--p5);
+  --spacing-p6: var(--p6);
+  --spacing-p7: var(--p7);
+  --spacing-p8: var(--p8);
+  --spacing-p9: var(--p9);
+  --spacing-p10: var(--p10);
+  --spacing-p11: var(--p11);
+  --spacing-p12: var(--p12);
+
+  --spacing-g1: var(--g1);
+  --spacing-g2: var(--g2);
+  --spacing-g3: var(--g3);
+  --spacing-g4: var(--g4);
+  --spacing-g5: var(--g5);
+  --spacing-g6: var(--g6);
+  --spacing-g7: var(--g7);
+  --spacing-g8: var(--g8);
+  --spacing-g9: var(--g9);
+  --spacing-g10: var(--g10);
+  --spacing-g11: var(--g11);
+  --spacing-g12: var(--g12);
+  --spacing-g13: var(--g13);
+}
+
+/* ------------------------------------------------------------------
+   Base element styles (same defaults the Webflow site ships)
+------------------------------------------------------------------- */
+@layer base {
+  body {
+    @apply bg-n2 font-body text-b4 leading-xl font-normal text-[#333];
+    background-image: url("/images/mask-group-9-80040.svg");
+    background-position: 50%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply m-0 font-heading font-normal text-n4 uppercase;
+  }
+  h1 {
+    @apply text-h1 leading-s;
+  }
+  h2 {
+    @apply text-h2 leading-l;
+  }
+  h3 {
+    @apply text-h3 leading-2xl;
+  }
+  h4 {
+    @apply text-h4 leading-2xl tracking-m;
+  }
+
+  p {
+    @apply m-0 font-body text-b4 leading-xl font-normal text-[#3b001bb3];
+  }
+
+  a {
+    @apply text-b4 text-n4 no-underline;
+  }
+
+  img {
+    display: inline-block;
+    max-width: 100%;
+    height: auto;
+    vertical-align: middle;
+  }
+
+  button {
+    cursor: pointer;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

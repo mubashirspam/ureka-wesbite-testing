@@ -1,0 +1,21 @@
+<svg width="1436" height="1456" viewBox="0 0 1436 1456" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<mask id="mask0_29009_1278" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="1436" height="5571">
+<rect width="1436" height="5571" fill="url(#pattern0_29009_1278)"/>
+</mask>
+<g mask="url(#mask0_29009_1278)">
+<g opacity="0.36" filter="url(#filter0_f_29009_1278)">
+<rect width="1436" height="1344" fill="white"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_29009_1278" x="-366.7" y="-366.7" width="2169.4" height="2077.4" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="183.35" result="effect1_foregroundBlur_29009_1278"/>
+</filter>
+<pattern id="pattern0_29009_1278" patternUnits="userSpaceOnUse" patternTransform="matrix(4.5056 0 0 4.5056 0 0)" preserveAspectRatio="none" viewBox="0 0 450.56 450.56" width="1" height="1">
+<g id="pattern0_29009_1278_inner">
+<circle cx="44" cy="44" r="44" fill="white"/>
+</g>
+</pattern></defs>
+</svg>
