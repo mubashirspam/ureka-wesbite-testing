@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /* ------------------------------------------------------------------
-   Agenflow design tokens (mirrors the original Webflow variables)
+   Ureka brand tokens (charcoal + Ureka red primary, brand secondaries)
    Breakpoints follow Webflow: desktop-first at 991 / 767 / 479px and
    a large-desktop step at 1440px.
 ------------------------------------------------------------------- */
@@ -15,20 +15,20 @@
   --breakpoint-tab: 992px; /* max-tab:  <= 991px */
   --breakpoint-xl2: 1440px; /* xl2:      >= 1440px */
 
-  --color-c1: #82a0ff;
-  --color-c2: #f26c17;
-  --color-c3: #c0ecbf;
-  --color-c4: #a0325a;
-  --color-c5: #f0befa;
-  --color-c6: #2d7864;
-  --color-c7: #f09fa8;
-  --color-c8: #526123;
-  --color-c9: #c7caff;
+  --color-c1: #3375a0;
+  --color-c2: #ea1d12;
+  --color-c3: #92d8a0;
+  --color-c4: #e2662e;
+  --color-c5: #f2c14e;
+  --color-c6: #327350;
+  --color-c7: #e8a898;
+  --color-c8: #6ca0e0;
+  --color-c9: #f6d3c9;
   --color-n1: #ffffff;
-  --color-n2: #fefae7;
-  --color-n3: #4b4548;
-  --color-n4: #3b001b;
-  --color-forest: #09352d;
+  --color-n2: #fff8f4;
+  --color-n3: #4a4a4a;
+  --color-n4: #2a2a2a;
+  --color-forest: #1e1e1e;
 
   --leading-s: 100%;
   --leading-m: 150%;
@@ -310,7 +310,7 @@
   }
 
   p {
-    @apply m-0 font-body text-b4 leading-xl font-normal text-[#3b001bb3];
+    @apply m-0 font-body text-b4 leading-xl font-normal text-[#2a2a2ab3];
   }
 
   a {

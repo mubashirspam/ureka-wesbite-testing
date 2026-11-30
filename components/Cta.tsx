@@ -32,7 +32,7 @@ export default function Cta() {
         </div>
       </div>
       <div className="absolute right-0 bottom-0 flex h-full w-1/2 items-center justify-center max-tab:static max-tab:mt-p3 max-tab:w-full">
-        <img src={img("frame-16-1b22d.webp")} alt="" loading="lazy" data-reveal
+        <img src={img("cta-beanie-portrait.jpg")} alt="" loading="lazy" data-reveal
           className="static h-full w-full translate-x-[100px] scale-110 object-cover transition-[translate,scale] duration-[1200ms] ease-out-cubic inview:translate-x-0 inview:scale-100" />
         <div
           data-reveal

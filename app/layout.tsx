@@ -25,9 +25,9 @@ const playfair = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Agenflow - Digital Agency",
+  title: "Ureka - Your own marketing team",
   description:
-    "A results-driven digital agency helping startups and businesses grow online through strategy, development, and marketing.",
+    "Ureka builds dedicated marketing teams around every brand. Your team, your rekha.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

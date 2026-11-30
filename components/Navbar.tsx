@@ -45,9 +45,9 @@ export default function Navbar() {
           <Link
             href="/"
             aria-current="page"
-            className="relative w-full max-w-[131px] max-tab:max-w-[150px] max-mob:max-w-[130px] max-mob:min-w-[130px]"
+            className="relative w-full max-w-[120px] max-tab:max-w-[120px] max-mob:max-w-[104px] max-mob:min-w-[104px]"
           >
-            <img src={img("logo-bd867.svg")} alt="Site Logo" className="w-full" />
+            <img src={img("ureka-logo.png")} alt="Ureka" width={900} height={264} className="w-full" />
           </Link>
 
           <div className="flex w-full max-w-[910px] items-center justify-between gap-9 max-tab:justify-end">

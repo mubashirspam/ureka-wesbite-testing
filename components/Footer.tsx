@@ -5,7 +5,7 @@ import RollLink from "./ui/RollLink";
 
 const socials = [
   { label: "Instagram", href: "https://www.instagram.com/", bg: "bg-c5", text: "text-n4" },
-  { label: "Twitter", href: "https://x.com/", bg: "bg-c7", text: "text-n1" },
+  { label: "Twitter", href: "https://x.com/", bg: "bg-c2", text: "text-n1" },
   { label: "Facebook", href: "https://www.facebook.com/", bg: "bg-c3", text: "text-n4" },
 ];
 
@@ -19,7 +19,8 @@ export default function Footer() {
         <div className="flex flex-col items-start max-tab:gap-g12">
           <div className="flex w-full items-start justify-between gap-g9 max-tab:flex-col">
             <Link href="/" aria-current="page" className="inline-block w-1/3 max-w-[400px] max-tab:w-full max-tab:max-w-[250px]">
-              <img src={img("frame-79-14d80.svg")} alt="" />
+              <img src={img("ureka-logo.png")} alt="Ureka" width={900} height={264} className="w-full" />
+              <p className="mt-3 font-body text-b2 tracking-[0.3em] text-n3 lowercase max-mob:text-b1">your own marketing team</p>
             </Link>
 
             <div className="flex w-full max-w-[650px] flex-col gap-g11">
@@ -72,7 +73,7 @@ export default function Footer() {
           </div>
 
           <p className="-mt-[25px] w-[38%] font-heading text-b1 font-normal tracking-l text-n4 uppercase no-underline max-tab:mt-auto max-tab:w-auto">
-            © 2026 Digital Agency. All Rights Reserved.
+            © 2026 Ureka. All Rights Reserved.
           </p>
         </div>
       </div>

@@ -73,7 +73,7 @@ export default function Pricing() {
           <div data-reveal className={cn("relative grid w-full grid-cols-2 gap-g4 overflow-hidden max-tab:grid-cols-1", fadeIn)}>
             {plans.map((p) => (
               <div key={p.name} className={cn("relative flex h-full items-center overflow-hidden p-p4", p.bg)}>
-                <div className="relative flex h-full w-full flex-col gap-g7 border-x border-[#3b001b4d]">
+                <div className="relative flex h-full w-full flex-col gap-g7 border-x border-[#2a2a2a4d]">
                   <img src={border} alt="" className="absolute top-0 left-0 w-full" />
                   <div className="flex flex-col items-start gap-g5 px-p1 pt-p1">
                     <div className="flex flex-col items-start gap-1">
@@ -87,8 +87,8 @@ export default function Pricing() {
                     </div>
                   </div>
 
-                  <div className="flex h-5 w-full justify-center border-y border-[#3b001b4d] bg-[#3b001b1a] max-mob:h-3">
-                    <div className="h-full w-px bg-[#3b001b4d]" />
+                  <div className="flex h-5 w-full justify-center border-y border-[#2a2a2a4d] bg-[#2a2a2a1a] max-mob:h-3">
+                    <div className="h-full w-px bg-[#2a2a2a4d]" />
                   </div>
 
                   <div className="flex flex-col items-start gap-g2 px-p1 max-mob:gap-g1">
