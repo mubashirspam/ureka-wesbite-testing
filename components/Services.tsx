@@ -99,14 +99,24 @@ const cards: Card[] = [
 
 function ServiceCard({ c, hoverReveal }: { c: Card; hoverReveal: boolean }) {
   // Cards 2-5 only show their sticker, doodle and title while hovered (desktop).
-  const reveal = hoverReveal && "transition-opacity duration-300 ease-out-quad tab:opacity-0 tab:group-hover:opacity-100";
+  const reveal =
+    hoverReveal &&
+    "transition-opacity duration-300 ease-out-quad tab:opacity-0 tab:group-hover:opacity-100";
   return (
-    <Link href={c.href} className="group relative flex max-w-[520px] flex-col items-center">
+    <Link
+      href={c.href}
+      className="group relative flex max-w-[520px] flex-col items-center"
+    >
       <div
         className="relative w-full border-[16px] max-tab:border-[10px] max-mobl:border-8"
         style={{ borderColor: c.frame }}
       >
-        <img src={img(c.image)} alt="" loading="lazy" className="h-full w-full object-cover" />
+        <img
+          src={img(c.image)}
+          alt=""
+          loading="lazy"
+          className="h-full w-full object-cover"
+        />
         <div className="pointer-events-none absolute inset-0 h-full w-full bg-[#00000026]" />
         <div
           className={cn(
@@ -115,7 +125,10 @@ function ServiceCard({ c, hoverReveal }: { c: Card; hoverReveal: boolean }) {
           )}
           style={{ backgroundColor: c.labelBg }}
         >
-          <p className="font-heading text-b1 font-normal tracking-l uppercase" style={{ color: c.labelColor }}>
+          <p
+            className="font-heading text-b1 font-normal tracking-l uppercase"
+            style={{ color: c.labelColor }}
+          >
             {c.label}
           </p>
         </div>
@@ -139,7 +152,9 @@ function ServiceCard({ c, hoverReveal }: { c: Card; hoverReveal: boolean }) {
         <p
           className={cn(
             "text-center font-heading text-h4 leading-3xl font-normal tracking-m uppercase max-tab:text-b2",
-            c.wide ? "max-w-[250px] max-tab:max-w-[212px] max-mobl:max-w-[200px]" : "max-w-[212px]",
+            c.wide
+              ? "max-w-[250px] max-tab:max-w-[212px] max-mobl:max-w-[200px]"
+              : "max-w-[212px]",
           )}
           style={{ color: c.titleColor }}
         >

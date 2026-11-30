@@ -1,5 +1,6 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 
 /**
@@ -8,8 +9,11 @@ import { useEffect } from "react";
  * (`inview:` variant).
  */
 export default function RevealObserver() {
+  const pathname = usePathname();
   useEffect(() => {
-    const els = document.querySelectorAll<HTMLElement>("[data-reveal]:not([data-inview])");
+    const els = document.querySelectorAll<HTMLElement>(
+      "[data-reveal]:not([data-inview])",
+    );
     const io = new IntersectionObserver(
       (entries) => {
         for (const e of entries) {
@@ -23,6 +27,6 @@ export default function RevealObserver() {
     );
     els.forEach((el) => io.observe(el));
     return () => io.disconnect();
-  }, []);
+  }, [pathname]);
   return null;
 }

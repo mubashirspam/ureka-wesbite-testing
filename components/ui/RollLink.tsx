@@ -13,14 +13,30 @@ export default function RollLink({
   className?: string;
   current?: boolean;
 }) {
-  const base =
-    "font-heading text-b1 leading-xl font-normal text-n4 uppercase no-underline transition-[translate,color] duration-500 ease-out-quad group-hover:-translate-y-full group-hover:text-c2";
+  const base = cn(
+    "font-heading text-b1 leading-xl font-normal uppercase no-underline transition-[translate,color] duration-500 ease-out-quad group-hover:-translate-y-full group-hover:text-c2",
+    current ? "text-c2" : "text-n4",
+  );
   return (
-    <div className={cn("group relative flex items-center justify-center overflow-hidden", className)}>
-      <Link href={href} aria-current={current ? "page" : undefined} className={base}>
+    <div
+      className={cn(
+        "group relative flex items-center justify-center overflow-hidden",
+        className,
+      )}
+    >
+      <Link
+        href={href}
+        aria-current={current ? "page" : undefined}
+        className={base}
+      >
         {children}
       </Link>
-      <Link href={href} tabIndex={-1} aria-hidden="true" className={cn(base, "absolute -bottom-full")}>
+      <Link
+        href={href}
+        tabIndex={-1}
+        aria-hidden="true"
+        className={cn(base, "absolute -bottom-full")}
+      >
         {children}
       </Link>
     </div>

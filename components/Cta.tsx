@@ -19,8 +19,8 @@ export default function Cta() {
               <Split text="Let’s Build Together" />
             </h2>
             <p className="max-w-[420px] font-body text-b4 leading-m font-medium text-n1">
-              Let’s Build Together and turn your ideas into powerful digital solutions. We collaborate closely with you to
-              design.
+              Let’s Build Together and turn your ideas into powerful digital
+              solutions. We collaborate closely with you to design.
             </p>
           </div>
           <div>
@@ -28,19 +28,31 @@ export default function Cta() {
               Book a Free Call
             </Button>
           </div>
-
         </div>
       </div>
       <div className="absolute right-0 bottom-0 flex h-full w-1/2 items-center justify-center max-tab:static max-tab:mt-p3 max-tab:w-full">
-        <img src={img("cta-beanie-portrait.jpg")} alt="" loading="lazy" data-reveal
-          className="static h-full w-full translate-x-[100px] scale-110 object-cover transition-[translate,scale] duration-[1200ms] ease-out-cubic inview:translate-x-0 inview:scale-100" />
+        <img
+          src={img("cta-beanie-portrait.jpg")}
+          alt=""
+          loading="lazy"
+          data-reveal
+          className="static h-full w-full translate-x-[100px] scale-110 object-cover transition-[translate,scale] duration-[1200ms] ease-out-cubic inview:translate-x-0 inview:scale-100"
+        />
         <div
           data-reveal
           className="absolute -left-[103px] flex w-full max-w-[206px] scale-0 transition-[scale] duration-700 ease-out-cubic inview:scale-100 items-center justify-center max-tab:top-[26%] max-tab:right-[30px] max-tab:left-auto max-tab:max-w-[170px] max-mobl:top-[34%] max-mobl:w-1/5 max-mob:hidden"
         >
           <img src={img("group-19-41a6c.svg")} alt="" className="w-full" />
-          <img src={img("badge-text-cta-91028.svg")} alt="" className="absolute w-[63%] animate-spin-10" />
-          <img src={img("layer-2-9-d9baa.svg")} alt="" className="absolute w-[30%]" />
+          <img
+            src={img("badge-text-cta-91028.svg")}
+            alt=""
+            className="absolute w-[63%] animate-spin-10"
+          />
+          <img
+            src={img("layer-2-9-d9baa.svg")}
+            alt=""
+            className="absolute w-[30%]"
+          />
         </div>
       </div>
     </section>

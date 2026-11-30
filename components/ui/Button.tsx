@@ -55,16 +55,32 @@ export default function Button({
       )}
     >
       <div className="relative -mb-[5px] overflow-hidden">
-        <p className={cn(textBase, textColor[variant], "group-hover:-translate-y-full group-hover:scale-80")}>
+        <p
+          className={cn(
+            textBase,
+            textColor[variant],
+            "group-hover:-translate-y-full group-hover:scale-80",
+          )}
+        >
           {children}
         </p>
-        <p className={cn(textBase, textColor[variant], "absolute scale-80 group-hover:-translate-y-full group-hover:scale-100")}>
+        <p
+          className={cn(
+            textBase,
+            textColor[variant],
+            "absolute scale-80 group-hover:-translate-y-full group-hover:scale-100",
+          )}
+        >
           {children}
         </p>
       </div>
       {icon && (
         <div className="relative flex items-center justify-center overflow-hidden">
-          <img src={img(icon)} alt="" className="transition-[translate] duration-500 ease-out-quad group-hover:translate-x-6" />
+          <img
+            src={img(icon)}
+            alt=""
+            className="transition-[translate] duration-500 ease-out-quad group-hover:translate-x-6"
+          />
           <img
             src={img(icon)}
             alt=""

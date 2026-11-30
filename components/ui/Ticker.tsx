@@ -24,7 +24,12 @@ export default function Ticker({
           key={i}
           aria-hidden={i > 0 ? true : undefined}
           className={cn("flex animate-marquee", trackClassName)}
-          style={{ "--marquee-duration": `${duration}s`, "--marquee-gap": gap } as React.CSSProperties}
+          style={
+            {
+              "--marquee-duration": `${duration}s`,
+              "--marquee-gap": gap,
+            } as React.CSSProperties
+          }
         >
           {children}
         </div>

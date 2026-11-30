@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
+import ClipPaths from "@/components/ClipPaths";
+import Footer from "@/components/Footer";
+import Navbar from "@/components/Navbar";
+import RevealObserver from "@/components/RevealObserver";
 import "./globals.css";
 
 // Same font files the original Webflow site loads from Google Fonts.
@@ -30,10 +34,21 @@ export const metadata: Metadata = {
     "Ureka builds dedicated marketing teams around every brand. Your team, your rekha.",
 };
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export default function RootLayout({
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${boldonse.variable} ${dmSans.variable} ${playfair.variable}`}>
-      <body>{children}</body>
+    <html
+      lang="en"
+      className={`${boldonse.variable} ${dmSans.variable} ${playfair.variable}`}
+    >
+      <body>
+        <ClipPaths />
+        <Navbar />
+        <main>{children}</main>
+        <Footer />
+        <RevealObserver />
+      </body>
     </html>
   );
 }

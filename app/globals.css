@@ -308,6 +308,12 @@
   h4 {
     @apply text-h4 leading-2xl tracking-m;
   }
+  h5 {
+    @apply text-b4 leading-2xl;
+  }
+  h6 {
+    @apply text-b2 leading-2xl;
+  }
 
   p {
     @apply m-0 font-body text-b4 leading-xl font-normal text-[#2a2a2ab3];
@@ -326,6 +332,71 @@
 
   button {
     cursor: pointer;
+  }
+
+  ul {
+    margin: 0;
+    padding-left: 40px;
+    list-style: disc;
+    font-weight: 500;
+  }
+  ol {
+    margin: 0 0 10px;
+    padding-left: 40px;
+    list-style: decimal;
+    font-weight: 500;
+  }
+  li {
+    font-weight: 600;
+  }
+  strong {
+    @apply font-heading text-h4 leading-3xl font-normal text-n4 uppercase not-italic;
+  }
+  blockquote {
+    @apply mb-[10px] bg-c3 px-p6 py-p3 font-label text-b2 leading-xl font-medium text-n4 italic max-tab:px-p2;
+    border-left: 0;
+  }
+  label {
+    @apply mb-0 block font-heading text-h4 leading-3xl font-normal tracking-m text-n4 uppercase;
+  }
+  figure {
+    margin: 0 0 10px;
+  }
+}
+
+/* Rich text (CMS article bodies) – mirrors Webflow's w-richtext defaults */
+@utility rich {
+  &::before,
+  &::after {
+    content: " ";
+    display: table;
+    grid-area: 1 / 1 / 2 / 2;
+  }
+  &::after {
+    clear: both;
+  }
+  & figure {
+    position: relative;
+    max-width: 60%;
+  }
+  & figure img {
+    width: 100%;
+  }
+  & figure.w-richtext-align-fullwidth {
+    clear: both;
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+  & figure.w-richtext-align-fullwidth > div {
+    display: inline-block;
+  }
+  & ul,
+  & ol {
+    overflow: hidden;
   }
 }
 

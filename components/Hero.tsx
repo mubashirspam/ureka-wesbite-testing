@@ -25,18 +25,39 @@ export default function Hero() {
                 alt=""
                 className="absolute -top-[2px] -left-[18px] animate-spin-8 max-mob:-top-[6px] max-mob:-left-3 max-mob:w-[22px]"
               />
-              <div className={cn(labelBlock, "top-0 right-0 max-tab:-top-[22px] max-tab:-right-[6px] max-mobl:-top-4")} style={{ animationDelay: "0.1s" }}>
+              <div
+                className={cn(
+                  labelBlock,
+                  "top-0 right-0 max-tab:-top-[22px] max-tab:-right-[6px] max-mobl:-top-4",
+                )}
+                style={{ animationDelay: "0.1s" }}
+              >
                 <p className={label}>Development</p>
-                <img src={img("vector-78-f39b8.svg")} alt="" className={labelShape} />
+                <img
+                  src={img("vector-78-f39b8.svg")}
+                  alt=""
+                  className={labelShape}
+                />
               </div>
             </div>
 
             {/* Line 2 */}
             <div className="relative flex flex-row items-center">
-              <div className="relative flex w-[16%] animate-pop items-center justify-center" style={{ animationDelay: "0.1s" }}>
+              <div
+                className="relative flex w-[16%] animate-pop items-center justify-center"
+                style={{ animationDelay: "0.1s" }}
+              >
                 <img src={img("group-18-5ac69.svg")} alt="" />
-                <img src={img("badge-text-hero-f173d.svg")} alt="" className="absolute w-[63%] animate-spin-10" />
-                <img src={img("layer-2-d8f87.svg")} alt="" className="absolute w-[30%]" />
+                <img
+                  src={img("badge-text-hero-f173d.svg")}
+                  alt=""
+                  className="absolute w-[63%] animate-spin-10"
+                />
+                <img
+                  src={img("layer-2-d8f87.svg")}
+                  alt=""
+                  className="absolute w-[30%]"
+                />
               </div>
               <h2 data-reveal className={cn("group/split", title)}>
                 <Split text="your dlgital" />
@@ -47,11 +68,18 @@ export default function Hero() {
                 className="absolute top-0 left-[45%] animate-spin-8 max-tab:left-[40%] max-mobl:w-[27px] max-mob:-top-[14%] max-mob:left-[44%] max-mob:w-6"
               />
               <div
-                className={cn(labelBlock, "top-0 right-[16%] rotate-[-12deg] max-tab:-top-[14px] max-mobl:-top-[6px] max-mobl:right-[18%] max-mob:-top-3 max-mob:right-[10%]")}
+                className={cn(
+                  labelBlock,
+                  "top-0 right-[16%] rotate-[-12deg] max-tab:-top-[14px] max-mobl:-top-[6px] max-mobl:right-[18%] max-mob:-top-3 max-mob:right-[10%]",
+                )}
                 style={{ animationDelay: "0.4s" }}
               >
                 <p className={label}>Experience</p>
-                <img src={img("vector-79-f181d.svg")} alt="" className={labelShape} />
+                <img
+                  src={img("vector-79-f181d.svg")}
+                  alt=""
+                  className={labelShape}
+                />
               </div>
             </div>
 
@@ -66,19 +94,26 @@ export default function Hero() {
                 className="absolute bottom-[5px] -left-[14px] animate-spin-8 max-mob:bottom-[2px] max-mob:-left-[7px] max-mob:w-[17px]"
               />
               <div
-                className={cn(labelBlock, "right-0 bottom-[15px] rotate-[-5deg] max-tab:-bottom-1 max-mobl:-bottom-0.5 max-mob:-bottom-1.5")}
+                className={cn(
+                  labelBlock,
+                  "right-0 bottom-[15px] rotate-[-5deg] max-tab:-bottom-1 max-mobl:-bottom-0.5 max-mob:-bottom-1.5",
+                )}
                 style={{ animationDelay: "0.7s" }}
               >
                 <p className={label}>Development</p>
-                <img src={img("vector-80-d32ec.svg")} alt="" className={labelShape} />
+                <img
+                  src={img("vector-80-d32ec.svg")}
+                  alt=""
+                  className={labelShape}
+                />
               </div>
             </div>
           </div>
 
           <div className="flex max-w-[442px] animate-hero-sub flex-col items-start gap-g7 max-mobl:max-w-none">
             <p className="leading-m text-n3">
-              A results-driven digital agency helping startups and businesses grow online through strategy, development,
-              and marketing.
+              A results-driven digital agency helping startups and businesses
+              grow online through strategy, development, and marketing.
             </p>
             <Button href="/contact">Book a Free Call</Button>
           </div>

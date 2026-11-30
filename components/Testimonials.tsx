@@ -5,7 +5,8 @@ import SectionLabel from "./ui/SectionLabel";
 
 const reviews = [
   {
-    quote: "“They completely transformed our online presence. The website looks modern, fast, and professional. Highly recommended!”",
+    quote:
+      "“They completely transformed our online presence. The website looks modern, fast, and professional. Highly recommended!”",
     name: "Sarah Johnson",
     role: "Business Owner",
     avatar: "avatar-sarah-1493c.avif",
@@ -13,7 +14,8 @@ const reviews = [
     card: "relative z-1 ml-10 rotate-[-13deg] bg-c5 max-tab:ml-0 max-tab:rotate-none",
   },
   {
-    quote: "“After launching our new e-commerce site, started our sales doubled. Excellent design and strategy work!”",
+    quote:
+      "“After launching our new e-commerce site, started our sales doubled. Excellent design and strategy work!”",
     name: "Michael Lee",
     role: "Entrepreneur",
     avatar: "avatar-michael-1a560.webp",
@@ -21,7 +23,8 @@ const reviews = [
     card: "absolute left-1/4 z-3 rotate-[8deg] bg-c6 max-tab:relative max-tab:left-0 max-tab:rotate-none",
   },
   {
-    quote: "“Our SEO rankings improved within a few months, and we started getting consistent leads. The team is very responsive.”",
+    quote:
+      "“Our SEO rankings improved within a few months, and we started getting consistent leads. The team is very responsive.”",
     name: "David Smith",
     role: "David Smith",
     avatar: "avatar-david-8afd7.avif",
@@ -29,7 +32,8 @@ const reviews = [
     card: "absolute right-[24%] z-4 rotate-[-10deg] bg-c7 max-tab:relative max-tab:right-0 max-tab:rotate-none",
   },
   {
-    quote: "“Outstanding design, smooth communication, and exceptional results from beginning to project completion.”",
+    quote:
+      "“Outstanding design, smooth communication, and exceptional results from beginning to project completion.”",
     name: "Olivia Davis",
     role: "Startup Founder",
     avatar: "avatar-olivia-eea88.avif",
@@ -53,10 +57,17 @@ export default function Testimonials() {
           </div>
 
           <div className="absolute top-[28%] left-[48%] flex rotate-[24deg] flex-col items-start gap-[10px] max-tab:top-[7%] max-tab:right-0 max-tab:left-auto max-mob:top-[3%]">
-            <p data-reveal className="group/split font-label text-b2 font-medium text-n4 max-mob:text-b1">
+            <p
+              data-reveal
+              className="group/split font-label text-b2 font-medium text-n4 max-mob:text-b1"
+            >
               <Split text="Our Clients Say" />
             </p>
-            <img src={img("vector-85-55b4b.svg")} alt="" className="mt-[10px] animate-wiggle max-tab:max-w-[45px] max-mob:ml-[5px] max-mob:w-[30px]" />
+            <img
+              src={img("vector-85-55b4b.svg")}
+              alt=""
+              className="mt-[10px] animate-wiggle max-tab:max-w-[45px] max-mob:ml-[5px] max-mob:w-[30px]"
+            />
           </div>
 
           <div
@@ -72,15 +83,41 @@ export default function Testimonials() {
                 )}
               >
                 <div className="flex flex-col items-start gap-g5 max-mobl:gap-g3">
-                  <img src={img(r.light ? "quote-light-2cd59.svg" : "quote-dark-52852.svg")} alt="" />
-                  <p className={cn("text-b4 leading-m font-medium", r.light ? "text-n2" : "text-n4")}>{r.quote}</p>
+                  <img
+                    src={img(
+                      r.light
+                        ? "quote-light-2cd59.svg"
+                        : "quote-dark-52852.svg",
+                    )}
+                    alt=""
+                  />
+                  <p
+                    className={cn(
+                      "text-b4 leading-m font-medium",
+                      r.light ? "text-n2" : "text-n4",
+                    )}
+                  >
+                    {r.quote}
+                  </p>
                 </div>
                 <div className="flex justify-between">
                   <div className="flex flex-col items-start gap-1.5">
-                    <p className={cn("font-heading text-b1 font-normal tracking-l uppercase", r.light ? "text-n2" : "text-n4")}>
+                    <p
+                      className={cn(
+                        "font-heading text-b1 font-normal tracking-l uppercase",
+                        r.light ? "text-n2" : "text-n4",
+                      )}
+                    >
                       {r.name}
                     </p>
-                    <p className={cn("text-b2 font-normal", r.light ? "text-n2" : "text-n4")}>{r.role}</p>
+                    <p
+                      className={cn(
+                        "text-b2 font-normal",
+                        r.light ? "text-n2" : "text-n4",
+                      )}
+                    >
+                      {r.role}
+                    </p>
                   </div>
                   <img
                     src={img(r.avatar)}
